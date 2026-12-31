@@ -1,0 +1,21 @@
+CASA DA SUYANNE - como colocar no celular
+
+1. Entre em github.com e crie uma conta, se ainda nao tiver.
+2. Clique em New repository. Nome: CasaDashboard. Deixe como Public e clique em Create repository.
+3. Clique em "uploading an existing file".
+4. Descompacte o zip, abra a pasta casa-da-suyanne e arraste TUDO o que esta dentro dela,
+   inclusive a pasta "fontes". Depois clique em Commit changes.
+5. Va em Settings > Pages. Em Branch escolha main e / (root). Clique em Save.
+6. Espere alguns minutos e atualize a pagina. O link aparece no topo:
+   https://SEU-USUARIO.github.io/CasaDashboard/
+7. Mande o link para quem vai usar.
+
+NO CELULAR
+iPhone: abra no Safari > Compartilhar > Adicionar a Tela de Inicio.
+        Comece a usar so depois, abrindo pelo icone.
+Android: abra no Chrome > tres pontinhos > Instalar app ou Adicionar a tela inicial.
+
+IMPORTANTE
+- O site e publico, mas so contem o app vazio. O que ela escreve fica no aparelho dela.
+- Nunca envie para o GitHub os arquivos de copia de seguranca (casa-da-suyanne-DATA.json).
+- Fontes: DM Sans e Instrument Serif, licenca SIL Open Font License.

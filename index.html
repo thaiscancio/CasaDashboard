@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Casa da Suyanne</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Casa">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<aside id="lado" aria-label="Seções"></aside>
+<div id="corpo">
+<p id="aviso" role="status" hidden></p>
+<main id="tela"><div class="esq" aria-label="Carregando"><i></i><i></i><i></i><i></i></div></main>
+</div>
+<nav id="baixo" aria-label="Seções"></nav>
+<dialog id="dlg" aria-labelledby="dt"><form id="frm" novalidate></form></dialog>
+<dialog id="menu" aria-label="Menu"></dialog>
+<dialog id="ed" aria-label="Anotação"><div class="ed">
+<input id="ntit" placeholder="Título da anotação" aria-label="Título">
+<div class="lin"><input id="ntop" class="g" list="tops" placeholder="Assunto (opcional)" aria-label="Assunto"><datalist id="tops"></datalist><input id="ndat" class="g" type="date" aria-label="Data"></div>
+<textarea id="ntxt" placeholder="Escreva aqui. Salva sozinho." aria-label="Texto"></textarea>
+<div class="lin sp"><button class="ln" data-a="delnota">Apagar</button><span class="m g" id="nst" role="status"></span><button class="b1" data-a="fechanota">Pronto</button></div></div></dialog>
+<dialog id="ver" aria-label="Arquivo"><div class="ed"><div class="lin sp"><b id="vt" class="g"></b><button class="b2" data-a="verx">Fechar</button></div><div id="vc"></div></div></dialog>
+<dialog id="cf" aria-labelledby="cft"><div class="ed"><h2 id="cft"></h2><p id="cfp"></p><div class="lin sp"><button class="b2" data-a="cfx">Cancelar</button><button class="b1 perigo" data-a="cfok" id="cfok">Apagar</button></div></div></dialog>
+<input id="upj" type="file" hidden accept=".json,application/json">
+<div id="toast" role="status" popover="manual" hidden></div>
+<script src="local.js"></script>
+<script src="base.js"></script>
+<script src="casa.js"></script>
+<script src="planos.js"></script>
+<script src="dinheiro.js"></script>
+<script src="acoes.js"></script>
+</body>
+</html>
